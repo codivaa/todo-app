@@ -11,3 +11,95 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fafafa;
+}
+
+.app {
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Top background */
+.background {
+  height: 300px;
+  background: linear-gradient(135deg, #6a5af9, #a855f7);
+}
+
+/* Center container */
+.container {
+  width: 100%;
+  max-width: 550px;
+  margin: -200px auto 0;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  letter-spacing: 12px;
+  font-size: 36px;
+}
+
+.moon {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Input */
+.todo-input input {
+  width: 100%;
+  padding: 18px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* Todo box */
+.todo-box {
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.todo-item:last-child {
+  border-bottom: none;
+}
+
+.circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+}
+
+.todo-item p {
+  font-size: 16px;
+  color: #444;
+}
